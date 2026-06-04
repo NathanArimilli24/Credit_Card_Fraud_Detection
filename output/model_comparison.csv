@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc
+Decision Tree,0.962,0.9274,0.8928,0.9097,0.9708
+KNN (k=7),0.949,0.8884,0.8718,0.88,0.9627
+Naive Bayes,0.9105,0.8272,0.7366,0.7793,0.9268
+Logistic Regression,0.9015,0.8258,0.6853,0.749,0.9428

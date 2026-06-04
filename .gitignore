@@ -1,0 +1,26 @@
+# Local portfolio copy (not published)
+website/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+.vscode/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Large raw data (download from Kaggle — see code/make_balanced.py)
+data/fraudTest.csv
+data/fraudTrain.csv
+code/fraudTest.csv

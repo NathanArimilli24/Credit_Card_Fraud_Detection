@@ -1,0 +1,13 @@
+# Python 3.9+.  scikit-learn is pinned <1.6 because category_encoders 2.6.x
+# is not yet compatible with scikit-learn 1.6's estimator-tags API.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4,<1.6
+category_encoders>=2.6
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.12
+
+# Only needed to open/run the notebooks (not the .py scripts):
+jupyter>=1.0
+nbconvert>=7.0
